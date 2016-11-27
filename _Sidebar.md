@@ -1,0 +1,1 @@
+[Magento connect](https://www.magentocommerce.com/magento-connect/yandex-delivery.html)
