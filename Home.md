@@ -4,3 +4,4 @@
 Совместимость с версиями Magento 1.8-1.9.3
 
 * [Autocomplete](https://github.com/SlavaYurthev/Yandex/wiki/Autocomplete)
+* [Виджет Доставки](https://github.com/SlavaYurthev/Yandex/wiki/Widget)
