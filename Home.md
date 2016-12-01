@@ -2,3 +2,5 @@
 ## Корзинный виджет + API
 ### Модуль для работы с Яндекс Доставкой на CMS Magento
 Совместимость с версиями Magento 1.8-1.9.3
+
+* [Autocomplete](https://github.com/SlavaYurthev/Yandex/wiki/Autocomplete)
