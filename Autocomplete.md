@@ -26,3 +26,7 @@
 * billing:street1
 * billing:house
 * billing:postcode
+
+### Callback
+
+* [Callback функция на onchange элементов](https://github.com/SlavaYurthev/Yandex/blob/master/js/SY/yandex/autocomplete/autocomplete.js#L151)
