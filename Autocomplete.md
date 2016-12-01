@@ -12,4 +12,17 @@
 * ID Клиента - ID Вашей учётной записи в delivery.yandex.ru
 * "autocomplete" и "getIndex" ключи доступа полученные в delivery.yandex.ru
 
-Затем все элементы с id="billing[city\street1\house\postcode]\shipping[city\street1\house\postcode]" будут инициализированы в качестве autocomplete полей
+### Использование
+
+Поля для autocomplete инициализируются автоматически с помощью id элементов
+
+### Список id 
+
+* shipping:city
+* shipping:street1
+* shipping:house
+* shipping:postcode
+* billing:city
+* billing:street1
+* billing:house
+* billing:postcode
