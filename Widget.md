@@ -10,6 +10,7 @@
 * ID Отправителя - ID Вашего магазина
 * ID Клиента - ID Вашей учётной записи в delivery.yandex.ru
 * Ключ Виджета
+* Добавить в ваши shipping и\или billing формы поле с `name="`billing\shipping`[house]"` и `id="`billing\shipping`:house"`
 * Установить [Callback]() функции
 
 Пример: `<script type="text/javascript" src="https://delivery.yandex.ru/widget/loader?resource_id=`**ID_Отправителя**`&amp;sid=`**ID_Клиента**`&amp;key=`**Ключ_Виджета**`"></script>`
