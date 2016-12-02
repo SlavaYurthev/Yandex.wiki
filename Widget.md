@@ -21,7 +21,7 @@
 
 **Пример**: `sy.yandex.delivery.onDeliveryChange(function(){ shippmentMethodStep.save(); });`
 
-* [Сохранение черновика заказа](https://github.com/SlavaYurthev/Yandex/blob/master/js/SY/yandex/delivery/delivery.js#L99) (Необходимо разместить в вашей корзине после успешной валидации но перед редиректом, а сам редирект передать в качестве callback функции внутри)
+* [Сохранение черновика заказа](https://github.com/SlavaYurthev/Yandex/blob/master/js/SY/yandex/delivery/delivery.js#L99) (Необходимо разместить в вашей корзине после успешной валидации и сохранением НО перед редиректом, а сам редирект передать в качестве callback функции внутри)
 
 **Пример**: `sy.yandex.delivery.save(function(){ window.location.href = this.successUrl; });`
 
