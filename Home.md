@@ -6,3 +6,7 @@
 * [Установка](https://github.com/SlavaYurthev/Yandex/wiki/Installation)
 * [Autocomplete](https://github.com/SlavaYurthev/Yandex/wiki/Autocomplete)
 * [Корзинный Виджет](https://github.com/SlavaYurthev/Yandex/wiki/Widget)
+
+### ВАЖНО!
+
+* Требуется обновление Prototype до 1.7.3 версии (по-умолчанию стоит 1.7)
